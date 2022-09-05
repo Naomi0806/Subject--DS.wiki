@@ -1,0 +1,1 @@
+A proposta do nosso grupo é criar um aplicativo para aluguéis de ternos, onde as pessoas possam solicitar o aluguel da roupa, e as marcas a disponibilizam para o uso
