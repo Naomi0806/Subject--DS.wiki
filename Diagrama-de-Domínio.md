@@ -1,1 +1,1 @@
-![WhatsApp Image 2022-09-19 at 21 32 19](https://user-images.githubusercontent.com/89815221/191142345-0931cb23-439d-4ea0-84c8-71744c86f6ec.jpeg)
+![diagramaDOM](https://user-images.githubusercontent.com/89815221/192405985-f5064043-cb2f-49fb-8f1d-0dc64be75cba.jpg)
